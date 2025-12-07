@@ -1,0 +1,4 @@
+name: ProxyProtocolTester
+version: '1.0'
+main: net.tards.proxyProtocolTester.ProxyProtocolTester
+api-version: '1.21'
